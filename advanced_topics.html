@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+
+  <title>Advanced Topics</title>
+  <meta name="description" content="Advanced Topics curriculum by hocbigg.">
+  <meta name="author" content="hocbigg">
+
+  <link rel="canonical" href="https://hocbigg.github.io/comparative-law/advanced_topics.html">
+  <meta property="og:title" content="Advanced Topics">
+  <meta property="og:description" content="Advanced Topics curriculum by hocbigg.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hocbigg.github.io/comparative-law/advanced_topics.html">
+  <link rel="icon" href="https://hocbigg.github.io/images/favicon.ico">
+
+  <style>
+:root {
+  color-scheme: light dark;
+
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #595959;
+  --border: #e0e0e0;
+  --th-bg: #f6f8fa;
+  --code-bg: #f4f4f4;
+  --link: #0969da;
+  --focus-ring: #0969da;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --fg: #e6edf3;
+    --muted: #8b949e;
+    --border: #30363d;
+    --th-bg: #161b22;
+    --code-bg: #161b22;
+    --link: #58a6ff;
+    --focus-ring: #58a6ff;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 1.5rem auto;
+  max-width: 60rem;
+  padding: 0 1rem 3.5rem;
+  background-color: var(--bg);
+  color: var(--fg);
+  font: 1.15rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow-wrap: break-word;
+}
+
+.site-header {
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 0.5rem 1.25rem;
+  font-size: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+nav .nav-brand {
+  color: var(--fg);
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
+.skip-link {
+  position: absolute;
+  transform: translateY(-150%);
+  left: 1rem;
+  background: var(--fg);
+  color: var(--bg);
+  padding: 0.5rem 1rem;
+  z-index: 100;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(1rem);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--fg);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 2rem;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--border);
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 1.15rem;
+}
+
+h6 {
+  font-size: 1rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+p, ul, ol, blockquote, table {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+li > ul,
+li > ol {
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+}
+
+li {
+  margin-bottom: 0.25rem;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:has(img) {
+  text-decoration: none;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-header .page-subtitle {
+  color: var(--muted);
+  font-size: 1.15rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.page-header img {
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.875em;
+  background-color: var(--code-bg);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+pre {
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  overflow-x: auto;
+  tab-size: 2;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+  border: none;
+  font-size: 0.9rem;
+  border-radius: 0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.6rem 0.75rem;
+  vertical-align: top;
+}
+
+th {
+  background-color: var(--th-bg);
+  font-weight: 600;
+}
+
+blockquote {
+  margin-inline: 0;
+  border-left: 4px solid var(--border);
+  padding-left: 1rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    max-width: none;
+    color: #000;
+    background: #fff;
+  }
+  .skip-link, nav {
+    display: none;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <nav aria-label="Main Navigation">
+    <ul>
+      <li><a href="https://hocbigg.github.io/" class="nav-brand">Hocbigg</a></li>
+      <li><a href="/comparative-law/">Comparative Law</a></li>
+      <li><a href="/comparative-law/advanced_topics.html">Advanced Topics</a></li>
+      <li><a href="https://github.com/hocbigg/comparative-law" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in new tab)</span></a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <article>
+
+<ul>
+<li><strong>Comparative Constitutional Law and Fundamental Rights</strong> — How rights adjudication and constitutional design vary across systems, from the Strasbourg court to the global migration of proportionality.</li>
+<li><strong>Comparative Private Law and the Harmonization Project</strong> — The traditional heartland of the discipline, studied through the actual instruments of transnational contract, tort, and sales law.</li>
+<li><strong>Legal Transplants, Convergence, and Globalization</strong> — The field's central theoretical debate, from Watson's transplants thesis to the empirical law-and-finance literature and its critics.</li>
+<li><strong>Comparative Criminal Justice and Procedure</strong> — How fact-finding, lay participation, and prosecution work across adversarial and inquisitorial systems, and how international tribunals blend them.</li>
+<li><strong>Islamic and East Asian Legal Systems in Depth</strong> — Sustained engagement with the non-Western legal traditions that the core curriculum could only survey.</li>
+</ul>
+<h2 id="comparative-constitutional-law-and-fundamental-rights">Comparative Constitutional Law and Fundamental Rights</h2>
+<p>How rights, courts, and constitutional design vary across systems — the branch of comparative law with the most active research frontier and the most visible practical stakes.</p>
+<p>The European Convention System: <a href="https://help.elearning.ext.coe.int/course/index.php?categoryid=313" target="_blank" rel="noopener noreferrer">Introduction to the ECHR and ECtHR (Council of Europe HELP Programme)</a> - a free, self-paced course taking you inside the most developed supranational rights system, covering the Convention's structure, interpretation, and the Strasbourg court's method of adjudication.</p>
+<p>Proportionality in Rights Adjudication: <a href="https://books.google.com/books?isbn=9781107401198" target="_blank" rel="noopener noreferrer">Proportionality: Constitutional Rights and their Limitations (Aharon Barak, Cambridge University Press)</a> - the definitive monograph on the doctrine that has spread from German administrative law into nearly every constitutional court on earth, written by a former Chief Justice who applied it in practice.</p>
+<p>Constitutionalism in the Muslim World: <a href="https://www.coursera.org/learn/muslim-world" target="_blank" rel="noopener noreferrer">Constitutional Struggles in the Muslim World (Ebrahim Afsah, University of Copenhagen on Coursera)</a> - a free course tracing constitutional ideas and institutions across Muslim-majority countries since the mid-19th century, including the debates over Islamism, secularism, and the very idea of an Islamic state.</p>
+<h2 id="comparative-private-law-and-the-harmonization-project">Comparative Private Law and the Harmonization Project</h2>
+<p>The substantive heartland of comparative law, studied through the actual harmonization instruments that now govern cross-border transactions.</p>
+<p>Transnational Contract Law: <a href="https://www.unidroit.org/instruments/commercial-contracts/unidroit-principles-2016" target="_blank" rel="noopener noreferrer">UNIDROIT Principles of International Commercial Contracts 2016 (UNIDROIT)</a> - the official free text of the leading transnational restatement of contract law, available in both black-letter and integral editions with commentary.</p>
+<p>European Private Law Codification: <a href="https://www.law.kuleuven.be/personal/mstorme/2009_02_DCFR_OutlineEdition.pdf" target="_blank" rel="noopener noreferrer">Principles, Definitions and Model Rules of European Private Law: Draft Common Frame of Reference, Outline Edition (von Bar, Clive &amp; Schulte-Nölke, KU Leuven)</a> - the free full text of the most ambitious attempt ever made to draft a European private law code.</p>
+<p>Comparative Tort Law: <a href="http://www.egtl.org/petl.html" target="_blank" rel="noopener noreferrer">Principles of European Tort Law (European Group on Tort Law)</a> - the free official text of the Tilburg Group's restatement of tort law principles, available in more than a dozen languages.</p>
+<p>International Sales Law: <a href="https://legal.un.org/avl/ls/Flechtner_IEL.html" target="_blank" rel="noopener noreferrer">The United Nations Convention on Contracts for the International Sale of Goods, Parts I and II (Harry M. Flechtner, UN Audiovisual Library of International Law)</a> - a free two-part video lecture series on the most successful commercial law treaty in history, from the UN's official international law lecture series.</p>
+<h2 id="legal-transplants-convergence-and-globalization">Legal Transplants, Convergence, and Globalization</h2>
+<p>The discipline's central theoretical question — whether law can travel, and whether legal systems are converging — together with the empirical literature that has transformed the debate.</p>
+<p>The Transplants Thesis: <a href="https://books.google.com/books?isbn=9780820315324" target="_blank" rel="noopener noreferrer">Legal Transplants: An Approach to Comparative Law (Alan Watson, University of Georgia Press)</a> - the short, provocative book that reframed comparative law around the borrowing and transplanting of legal rules, and that every later theorist responds to.</p>
+<p>The Non-Convergence Critique: <a href="https://www.pierre-legrand.com/european_legal_systems.pdf" target="_blank" rel="noopener noreferrer">European Legal Systems Are Not Converging (Pierre Legrand)</a> - the free full text of the most-cited counter-argument, holding that deep differences in legal mentality make genuine convergence between common and civil law impossible.</p>
+<p>Legal Origins and Finance: <a href="https://shleifer.scholars.harvard.edu/publications/law-and-finance" target="_blank" rel="noopener noreferrer">Law and Finance (La Porta, Lopez-de-Silanes, Shleifer &amp; Vishny)</a> - the free author copy of the paper that launched the empirical legal-origins literature linking a country's legal family to shareholder protection and financial development.</p>
+<p>The Empirical Turn: <a href="https://dash.harvard.edu/entities/publication/73120378-b99a-6bd4-e053-0100007fdf3b" target="_blank" rel="noopener noreferrer">The "Antidirector Rights Index" Revisited (Holger Spamann, Harvard DASH)</a> - a free open-access re-examination that corrects the original legal data and undermines several core legal-origins claims; essential reading after La Porta et al.</p>
+<h2 id="comparative-criminal-justice-and-procedure">Comparative Criminal Justice and Procedure</h2>
+<p>How fact-finding, adjudication, and prosecution differ across the adversarial and inquisitorial traditions, and how international tribunals blend them.</p>
+<p>The Two Procedural Models: <a href="https://books.google.com/books?isbn=9780300191288" target="_blank" rel="noopener noreferrer">The Faces of Justice and State Authority: A Comparative Approach to the Legal Process (Mirjan Damaska, Yale University Press)</a> - the classic framework for understanding how the coordinate and hierarchical ideals of state authority generate two fundamentally different procedural systems.</p>
+<p>International Criminal Procedure: <a href="https://www.coursera.org/learn/international-law-in-action-2" target="_blank" rel="noopener noreferrer">International Law in Action: Investigating and Prosecuting International Crimes (Carsten Stahn, Leiden University on Coursera)</a> - a free course offering an insider's view of the hybrid procedure of the international criminal courts and tribunals, from investigation through trial.</p>
+<p>Lay Adjudication Worldwide: <a href="https://scholarship.law.cornell.edu/facpub/305" target="_blank" rel="noopener noreferrer">Jury Systems Around the World (Valerie P. Hans, Cornell Law Faculty Publications)</a> - a free open-access survey of how countries from Japan to Argentina integrate ordinary citizens into criminal adjudication, contrasting pure juries with mixed tribunals of lay and professional judges.</p>
+<h2 id="islamic-and-east-asian-legal-systems-in-depth">Islamic and East Asian Legal Systems in Depth</h2>
+<p>Sustained engagement with the non-Western legal traditions that the core curriculum could only survey.</p>
+<p>Islamic Law: <a href="https://archive.org/details/introductiontois0000hall" target="_blank" rel="noopener noreferrer">An Introduction to Islamic Law (Wael B. Hallaq, Cambridge University Press)</a> - the standard one-volume introduction to Islamic jurisprudence and its modern transformations, free to borrow with a free Internet Archive account.</p>
+<p>Chinese Law: <a href="https://books.google.com/books?isbn=9781802200027" target="_blank" rel="noopener noreferrer">Advanced Introduction to Chinese Law (Donald Clarke, Edward Elgar Publishing)</a> - a concise overview of the contemporary Chinese legal system and its authoritarian legality by a leading scholar in the field.</p>
+<p>Japanese Law in Depth: <a href="https://www.edx.org/learn/law/institute-of-science-tokyo-basic-japanese-civil-law-2-2" target="_blank" rel="noopener noreferrer">Basic Japanese Civil Law 2: Contemporary Problems (Institute of Science Tokyo on edX)</a> - the free sequel to the core course, moving into contemporary Japanese civil law issues from contract cancellation and internet law to torts, bankruptcy, and protection of the elderly.</p>
+    </article>
+  </main>
+
+</body>
+</html>

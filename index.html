@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+
+  <title>Hocbigg - Comparative Law</title>
+  <meta name="description" content="Path to a free self-taught education in Comparative Law.">
+  <meta name="author" content="hocbigg">
+
+  <link rel="canonical" href="https://hocbigg.github.io/comparative-law/">
+  <meta property="og:title" content="Hocbigg - Comparative Law">
+  <meta property="og:description" content="Path to a free self-taught education in Comparative Law.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hocbigg.github.io/comparative-law/">
+  <link rel="icon" href="https://hocbigg.github.io/images/favicon.ico">
+
+  <style>
+:root {
+  color-scheme: light dark;
+
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #595959;
+  --border: #e0e0e0;
+  --th-bg: #f6f8fa;
+  --code-bg: #f4f4f4;
+  --link: #0969da;
+  --focus-ring: #0969da;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --fg: #e6edf3;
+    --muted: #8b949e;
+    --border: #30363d;
+    --th-bg: #161b22;
+    --code-bg: #161b22;
+    --link: #58a6ff;
+    --focus-ring: #58a6ff;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 1.5rem auto;
+  max-width: 60rem;
+  padding: 0 1rem 3.5rem;
+  background-color: var(--bg);
+  color: var(--fg);
+  font: 1.15rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow-wrap: break-word;
+}
+
+.site-header {
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 0.5rem 1.25rem;
+  font-size: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: var(--fg);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+nav .nav-brand {
+  color: var(--fg);
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
+.skip-link {
+  position: absolute;
+  transform: translateY(-150%);
+  left: 1rem;
+  background: var(--fg);
+  color: var(--bg);
+  padding: 0.5rem 1rem;
+  z-index: 100;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(1rem);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--fg);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 2rem;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--border);
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 1.15rem;
+}
+
+h6 {
+  font-size: 1rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+p, ul, ol, blockquote, table {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+li > ul,
+li > ol {
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+}
+
+li {
+  margin-bottom: 0.25rem;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:has(img) {
+  text-decoration: none;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-header .page-subtitle {
+  color: var(--muted);
+  font-size: 1.15rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.page-header img {
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.875em;
+  background-color: var(--code-bg);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+pre {
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  overflow-x: auto;
+  tab-size: 2;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+  border: none;
+  font-size: 0.9rem;
+  border-radius: 0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.6rem 0.75rem;
+  vertical-align: top;
+}
+
+th {
+  background-color: var(--th-bg);
+  font-weight: 600;
+}
+
+blockquote {
+  margin-inline: 0;
+  border-left: 4px solid var(--border);
+  padding-left: 1rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    max-width: none;
+    color: #000;
+    background: #fff;
+  }
+  .skip-link, nav {
+    display: none;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <nav aria-label="Main Navigation">
+    <ul>
+      <li><a href="https://hocbigg.github.io/" class="nav-brand">Hocbigg</a></li>
+      <li><a href="/comparative-law/">Comparative Law</a></li>
+      <li><a href="/comparative-law/advanced_topics.html">Advanced Topics</a></li>
+      <li><a href="https://github.com/hocbigg/comparative-law" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in new tab)</span></a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <article>
+<header class="page-header">
+  <img src="/images/logo.png" alt="Hocbigg logo">
+  <h1>Hocbigg - Comparative Law</h1>
+  <p class="page-subtitle">Path to a free self-taught education in Comparative Law.</p>
+  <p class="last-updated"><small>Last updated on: <time datetime="2026-10-03">2026-10-03</time></small></p>
+</header>
+<h2 id="introduction">Introduction</h2>
+<p>Comparative law is the study of how different legal systems around the world are structured, reasoned, and applied — and why they differ. Rather than teaching you the law of any one country, it gives you the tools to look at two or more legal systems side by side, understand what makes each one tick, and see your own legal assumptions as one option among several rather than as the natural or only way to organize law. This is useful well beyond legal scholarship: it matters for cross-border business, international policy work, and simply understanding how billions of people outside your own jurisdiction actually experience "law."</p>
+<p>This curriculum assumes no prior legal training. You don't need a law degree, a background in a specific jurisdiction, or prior coursework in jurisprudence to start. The only thing worth knowing going in is that comparative law is inherently abstract at first — you're learning a way of thinking about legal systems before you dive into the details of any particular one — so expect the early material to feel more conceptual than practical until the later subjects ground it in real traditions.</p>
+<h3 id="how-to-work-through-it">How to work through it</h3>
+<p>The four subjects are ordered deliberately, and it's worth following that order rather than jumping around. <em>Foundations of Comparative Law</em> comes first because it gives you the vocabulary and methods (especially the functional and cultural approaches) that the rest of the curriculum keeps referring back to — don't skip ahead without it. Within that subject, note that the two main textbooks (Zweigert &amp; Kötz and Siems) are alternatives, not sequential reading: pick the one that fits the way you learn and treat the other as optional.</p>
+<p>From there, <em>Legal Traditions of the World</em> widens the lens to all seven major traditions, so you don't come away thinking "comparative law" just means "common law versus civil law." Once you have that broader map, <em>The Common Law Tradition</em> and <em>The Civil Law Tradition</em> go deep on the two traditions you're most likely to encounter in practice, in either order — nothing forces you to do one before the other, though reading them back to back makes the closing Spamann lecture (which directly challenges the common/civil law contrast) land better, since you'll have both traditions fresh in mind to evaluate its claims against.</p>
+<h3 id="what-this-curriculum-doesnt-cover">What this curriculum doesn't cover</h3>
+<p>This is deliberately the core: the shared foundation that anyone studying comparative law needs before specializing. It does not cover specific legal families in depth beyond common and civil law (Islamic law, Hindu law, mixed jurisdictions, and so on get only a survey-level treatment here), nor does it get into applied areas like comparative constitutional law, comparative contract law, or law-and-development work. Once you've worked through these four subjects, that's where <a href="advanced_topics.html">Advanced Topics</a> picks up.</p>
+<h2 id="curriculum">Curriculum</h2>
+<h3 id="foundations-of-comparative-law">Foundations of Comparative Law</h3>
+<p>What comparative law is, what it is for, and the methods — above all the functional and cultural approaches — used to compare legal systems.</p>
+<p><a href="https://max-eup2012.mpipriv.de/index.php/Comparative_Law" target="_blank" rel="noopener noreferrer">Comparative Law (Ralf Michaels, Max Planck Encyclopedia of European Private Law)</a> - a free, compact overview of the field's purposes, methods, and historical development; read it first for orientation before committing to a full textbook.</p>
+<p><a href="https://books.google.com/books?isbn=9780198268598" target="_blank" rel="noopener noreferrer">An Introduction to Comparative Law (Konrad Zweigert &amp; Hein Kötz, Oxford University Press)</a> - the canonical functionalist textbook, still the standard treatment of the functional method and of the civil/common law contrast; work through it if you want the classic approach.</p>
+<p><a href="https://books.google.com/books?isbn=9781108744058" target="_blank" rel="noopener noreferrer">Comparative Law (Mathias Siems, Cambridge University Press)</a> - a more recent textbook that brings in socio-legal and critical perspectives; either this or Zweigert &amp; Kötz can serve as your main text, so choose the approach that suits you rather than reading both cover to cover.</p>
+<h3 id="legal-traditions-of-the-world">Legal Traditions of the World</h3>
+<p>The major legal traditions of the world — chthonic (indigenous), Talmudic, civil, Islamic, common, Hindu, and Asian — and how they persist, interact, and reconcile.</p>
+<p><a href="https://archive.org/details/legaltraditionso0000glen" target="_blank" rel="noopener noreferrer">Legal Traditions of the World: Sustainable Diversity in Law, 1st ed. (H. Patrick Glenn, Internet Archive)</a> - free to borrow with a free Internet Archive account; this 2000 edition covers the same seven traditions as later printings and remains the standard one-volume map of world legal traditions.</p>
+<p><a href="https://books.google.com/books?isbn=9780199669837" target="_blank" rel="noopener noreferrer">Legal Traditions of the World: Sustainable Diversity in Law, 5th ed. (H. Patrick Glenn, Oxford University Press)</a> - the current, updated edition; only worth buying if you want the latest revisions, since the borrowable 2000 text delivers the core argument in full.</p>
+<h3 id="the-common-law-tradition">The Common Law Tradition</h3>
+<p>The history, sources, reasoning, and institutions of the common law as it developed in England and spread across the world.</p>
+<p><a href="https://www.coursera.org/learn/intro-common-law" target="_blank" rel="noopener noreferrer">Introduction to English Common Law (University of London, Coursera)</a> - a six-week beginner course, free in audit mode, covering the history, constitutional background, sources, and courts of England and Wales, including an explicit comparison of common law and civil law systems.</p>
+<p><a href="https://www.gutenberg.org/ebooks/2449" target="_blank" rel="noopener noreferrer">The Common Law (Oliver Wendell Holmes, Jr., Project Gutenberg)</a> - the free full text of the 1881 classic on how common law doctrines actually took shape; a complement to the course above rather than a substitute, since it supplies the doctrinal and historical reasoning behind common law that the course's institutional overview doesn't cover in depth.</p>
+<p><a href="https://www.gutenberg.org/ebooks/2373" target="_blank" rel="noopener noreferrer">The Path of the Law (Oliver Wendell Holmes, Jr., Project Gutenberg)</a> - a short 1897 essay that distills the same ideas as the book above; useful as a warm-up before it or as a companion to it.</p>
+<h3 id="the-civil-law-tradition">The Civil Law Tradition</h3>
+<p>The civil law tradition — its Roman and canon law roots, codification, legal science, and institutions — as it operates across Europe, Latin America, and beyond.</p>
+<p><a href="https://archive.org/details/civillawtraditio0000merr_f2j3" target="_blank" rel="noopener noreferrer">The Civil Law Tradition: An Introduction to the Legal Systems of Europe and Latin America, 3rd ed. (John Henry Merryman &amp; Rogelio Pérez-Perdomo, Internet Archive)</a> - free to borrow; the classic short book on how civil law systems think, organize, and change, from their Roman roots to modern codification.</p>
+<p><a href="https://books.google.com/books?isbn=9781503607545" target="_blank" rel="noopener noreferrer">The Civil Law Tradition: An Introduction to the Legal Systems of Europe and Latin America, 4th ed. (Stanford University Press)</a> - the current edition, updated through Brexit and the state of the EU; the free 2007 edition above covers the essentials, so this is for those who want the latest.</p>
+<p><a href="https://www.edx.org/learn/law/institute-of-science-tokyo-basic-japanese-civil-law-3" target="_blank" rel="noopener noreferrer">Basic Japanese Civil Law (Institute of Science Tokyo, edX)</a> - a free seven-week course that takes you inside a working civil law system, with built-in comparisons to other countries; a practical complement to the Merryman book above, showing civil law in action rather than only in theory.</p>
+<p><a href="https://www.youtube.com/watch?v=uHrtq-hCiwo" target="_blank" rel="noopener noreferrer">The Myths and Reality of Common and Civil Law (Holger Spamann, Harvard Law School)</a> - a free one-hour lecture that empirically tests the standard common/civil law dichotomy; watch it last, after finishing both tradition subjects above, as a critical synthesis of how much of the conventional contrast actually holds up.</p>
+    </article>
+  </main>
+
+</body>
+</html>
